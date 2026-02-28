@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logo Tile</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header-main">
+      <!-- First Row -->
+      <div class="top-header pt-4">
+        <div class="container">
+          <div class="row pb-lg-0 pb-4 px-3 px-md-0">
+            <div
+              class="col-12 d-flex justify-content-between align-items-center"
+            >
+              <div class="logo-center">
+                <img
+                  src="images/logo.svg"
+                  alt="Company Logo"
+                  class="img-fluid logo-svg"
+                />
+              </div>
+
+              <!-- Toggle button -->
+              <button
+                class="navbar-toggler d-lg-none"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+              >
+                <span class="navbar-toggler-icon"></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Second Row (Collapsible) -->
+      <div class="bottom-header border-bottom">
+        <div class="container">
+          <div class="collapse navbar-collapse" id="mainNavbar">
+            <div class="row align-items-center py-3">
+              <!-- Search Bar -->
+              <div class="col-lg-1 col-md-12 col-12 mb-3 mb-lg-0">
+                <div class="search-wrapper">
+                  <img
+                    src="images/search-icon.svg"
+                    alt="Search"
+                    class="icon-img search-icon"
+                  />
+                </div>
+              </div>
+
+              <!-- Navigation Menu -->
+              <div class="col-lg-10 col-md-12 col-12 mb-3 mb-lg-0">
+                <nav class="main-nav">
+                  <ul
+                    class="nav flex-column flex-lg-row justify-content-center gap-lg-3 gap-0"
+                  >
+                    <li class="nav-item">
+                      <a class="nav-link active-tab" href="#">HOME</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">SPACES</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">PRODUCTS&SERVICES</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">SHOWROOMS</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">COMPANY</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">MEDIA</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">CONTACT</a>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+
+              <!-- Icons -->
+              <div class="col-lg-1 col-md-12 col-12">
+                <div
+                  class="header-icons d-flex justify-content-center justify-content-lg-end align-items-center"
+                >
+                  <a href="#" class="icon-link">
+                    <img
+                      src="images/cart-icon.svg"
+                      alt="Cart"
+                      class="icon-img"
+                    />
+                  </a>
+                  <a href="#" class="icon-link">
+                    <img
+                      src="images/heart-icon.svg"
+                      alt="Wishlist"
+                      class="icon-img"
+                    />
+                  </a>
+                  <a href="#" class="icon-link">
+                    <img
+                      src="images/user-icon.svg"
+                      alt="Account"
+                      class="icon-img"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- banner Section -->
+      <section class="hero-section">
+        <div class="container">
+          <div class="row justify-content-end">
+            <div class="col-lg-5 col-6">
+              <div class="hero-content-box">
+                <h1 class="hero-title">New Generation Ceramic Tile</h1>
+                <p class="hero-text">
+                  Penatibus sem vitae mollis luctus mi tellus. Maximus eu
+                  eleifend aptent dapibus metus maecenas consequat. Elementum
+                  interdum a semper. Netus nullam eros nisi volutpat nibh ex
+                  ultricies. Pharetra sagittis sit aliquet at. Magna nam platea
+                  justo.
+                </p>
+                <a href="#" class="btn btn-learn-more">LEARN MORE</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Products Section -->
+      <section class="products-section py-5 bg-light px-3 px-md-0">
+        <div class="container">
+          <!-- Section Heading -->
+          <div class="text-center mb-4">
+            <h2 class="fw-semibold">Products</h2>
+            <span class="section-underline"></span>
+            <p class="section-description">
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry. Lorem Ipsum has been the industry's standard dummy text.
+            </p>
+          </div>
+
+          <!-- Custom Grid -->
+          <div class="row g-lg-4 gy-5">
+            <!-- First -->
+            <div class="col-12 col-md-6 col-lg-5">
+              <div class="product-large">
+                <img src="images/product1.svg" alt="Bathroom Tiles" />
+                <div class="product-overlay">
+                  <h6>Bathroom Tiles</h6>
+                  <p>Ante mus blandit sapien sociosqu per consequat ad.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Second -->
+            <div class="col-12 col-md-6 col-lg-3">
+              <div class="product-large">
+                <img src="images/product2.svg" alt="Marble" />
+                <div class="product-overlay">
+                  <h6>Marble</h6>
+                  <p>Ante mus blandit sapien sociosqu</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Third -->
+            <div class="col-12 col-md-12 col-lg-4">
+              <div class="row g-lg-5 gy-5">
+                <!-- Small 1 -->
+                <div class="col-12 col-md-6 col-lg-12">
+                  <div class="product-small">
+                    <img src="images/product3.svg" alt="Outdoor Flooring" />
+                    <div class="product-overlay">
+                      <h6>Outdoor Flooring</h6>
+                      <p>Ante mus blandit sapien sociosqu</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Small 2 -->
+                <div class="col-12 col-md-6 col-lg-12">
+                  <div class="product-small">
+                    <img src="images/product4.svg" alt="Kitchen Interior" />
+                    <div class="product-overlay">
+                      <h6>Kitchen Interior</h6>
+                      <p>Ante mus blandit sapien sociosqu per consequat ad</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="projects-section py-5 bg-light-project px-3 px-md-0">
+        <div class="container">
+          <!-- Section Heading -->
+          <div class="text-center mb-5">
+            <h2 class="fw-semibold">Projects</h2>
+            <span class="section-underline"></span>
+            <p class="section-description">
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry. Lorem Ipsum has been the industry's standard dummy text.
+            </p>
+          </div>
+
+          <!-- Projects Grid -->
+          <div class="row g-4 justify-content-center">
+            <div class="col-md-6 col-lg-3">
+              <div class="project-card text-center">
+                <img src="images/project1.png" alt="Kingdom Tower" />
+                <h6>Kingdom Tower</h6>
+                <p>Marble Flooring</p>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="project-card text-center">
+                <img src="images/project2.png" alt="Dubai Mall" />
+                <h6>Dubai Mall</h6>
+                <p>Wood Flooring</p>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="project-card text-center">
+                <img src="images/project3.png" alt="King Road Offices" />
+                <h6>King Road Offices</h6>
+                <p>Outdoor Flooring</p>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div class="project-card text-center">
+                <img src="images/project4.png" alt="Beach Tower Alupang" />
+                <h6>Beach Tower Alupang</h6>
+                <p>Wood Flooring</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- View All Button -->
+          <div class="text-center mt-5">
+            <a href="#" class="btn btn-dark px-4 py-2 view-all-btn">VIEW ALL</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+      <div class="container">
+        <div class="row gy-4 px-5 px-md-0">
+          <!-- Logo Column -->
+          <div class="col-lg-3 col-md-6 col-sm-6">
+            <img
+              alt="Company Logo"
+              src="images/footer-logo.svg"
+              class="footer-logo-img"
+            />
+            <div class="social-icons mt-4">
+              <a href="#" aria-label="Facebook"
+                ><img alt="Facebook" src="images/fb.png"
+              /></a>
+              <a href="#" aria-label="Twitter"
+                ><img alt="Twitter" src="images/twitter.png"
+              /></a>
+              <a href="#" aria-label="Instagram"
+                ><img alt="Instagram" src="images/insta.png"
+              /></a>
+            </div>
+          </div>
+
+          <!-- Products -->
+          <div class="col-lg-3 col-md-6 col-sm-6">
+            <h6>Products</h6>
+            <ul class="footer-links">
+              <li><a href="#">Sand Stone</a></li>
+              <li><a href="#">Stone</a></li>
+              <li><a href="#">Cement</a></li>
+              <li><a href="#">Soft Stone</a></li>
+            </ul>
+          </div>
+
+          <!-- Services -->
+          <div class="col-lg-3 col-md-6 col-sm-6">
+            <h6>Services</h6>
+            <ul class="footer-links">
+              <li><a href="#">Measurement Service</a></li>
+              <li><a href="#">Product Advice</a></li>
+              <li><a href="#">Interior Design</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div class="col-lg-3 col-md-6 col-sm-6">
+            <h6>Contact Information</h6>
+            <address class="footer-contact">
+              318 Alimam Saud Ibn Abdul Aziz Branch Rd,<br />
+              An Nakhil, Riyadh 12374,<br />
+              Saudi Arabia
+            </address>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
