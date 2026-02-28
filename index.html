@@ -1,19 +1,23 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Logo Tile</title>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logo Tile</title>
+  <meta name="description" content="Discover our collection of ceramic tiles, marble, and flooring solutions.">
 
-    <!-- Bootstrap CSS -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
+  <!-- Preconnect for faster external resource loading -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
 
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css" />
-  </head>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Preload hero image for LCP optimization -->
+  <link rel="preload" href="images/hero-bg.svg" as="image" fetchpriority="high">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
 
   <body>
     <!-- Header -->
@@ -30,6 +34,7 @@
                   src="images/logo.svg"
                   alt="Company Logo"
                   class="img-fluid logo-svg"
+                  loading="lazy"
                 />
               </div>
 
@@ -62,6 +67,7 @@
                     src="images/search-icon.svg"
                     alt="Search"
                     class="icon-img search-icon"
+                    loading="lazy"
                   />
                 </div>
               </div>
@@ -107,6 +113,7 @@
                       src="images/cart-icon.svg"
                       alt="Cart"
                       class="icon-img"
+                      loading="lazy"
                     />
                   </a>
                   <a href="#" class="icon-link">
@@ -114,6 +121,7 @@
                       src="images/heart-icon.svg"
                       alt="Wishlist"
                       class="icon-img"
+                      loading="lazy"
                     />
                   </a>
                   <a href="#" class="icon-link">
@@ -121,6 +129,7 @@
                       src="images/user-icon.svg"
                       alt="Account"
                       class="icon-img"
+                      loading="lazy"
                     />
                   </a>
                 </div>
@@ -172,7 +181,11 @@
             <!-- First -->
             <div class="col-12 col-md-6 col-lg-5">
               <div class="product-large">
-                <img src="images/product1.svg" alt="Bathroom Tiles" />
+                <img
+                  src="images/product1.svg"
+                  alt="Bathroom Tiles"
+                  loading="lazy"
+                />
                 <div class="product-overlay">
                   <h6>Bathroom Tiles</h6>
                   <p>Ante mus blandit sapien sociosqu per consequat ad.</p>
@@ -183,7 +196,7 @@
             <!-- Second -->
             <div class="col-12 col-md-6 col-lg-3">
               <div class="product-large">
-                <img src="images/product2.svg" alt="Marble" />
+                <img src="images/product2.svg" alt="Marble" loading="lazy" />
                 <div class="product-overlay">
                   <h6>Marble</h6>
                   <p>Ante mus blandit sapien sociosqu</p>
@@ -197,7 +210,11 @@
                 <!-- Small 1 -->
                 <div class="col-12 col-md-6 col-lg-12">
                   <div class="product-small">
-                    <img src="images/product3.svg" alt="Outdoor Flooring" />
+                    <img
+                      src="images/product3.svg"
+                      alt="Outdoor Flooring"
+                      loading="lazy"
+                    />
                     <div class="product-overlay">
                       <h6>Outdoor Flooring</h6>
                       <p>Ante mus blandit sapien sociosqu</p>
@@ -208,7 +225,11 @@
                 <!-- Small 2 -->
                 <div class="col-12 col-md-6 col-lg-12">
                   <div class="product-small">
-                    <img src="images/product4.svg" alt="Kitchen Interior" />
+                    <img
+                      src="images/product4.svg"
+                      alt="Kitchen Interior"
+                      loading="lazy"
+                    />
                     <div class="product-overlay">
                       <h6>Kitchen Interior</h6>
                       <p>Ante mus blandit sapien sociosqu per consequat ad</p>
@@ -238,7 +259,11 @@
           <div class="row g-4 justify-content-center">
             <div class="col-md-6 col-lg-3">
               <div class="project-card text-center">
-                <img src="images/project1.png" alt="Kingdom Tower" />
+                <img
+                  src="images/project1.png"
+                  alt="Kingdom Tower"
+                  loading="lazy"
+                />
                 <h6>Kingdom Tower</h6>
                 <p>Marble Flooring</p>
               </div>
@@ -246,7 +271,11 @@
 
             <div class="col-md-6 col-lg-3">
               <div class="project-card text-center">
-                <img src="images/project2.png" alt="Dubai Mall" />
+                <img
+                  src="images/project2.png"
+                  alt="Dubai Mall"
+                  loading="lazy"
+                />
                 <h6>Dubai Mall</h6>
                 <p>Wood Flooring</p>
               </div>
@@ -254,7 +283,11 @@
 
             <div class="col-md-6 col-lg-3">
               <div class="project-card text-center">
-                <img src="images/project3.png" alt="King Road Offices" />
+                <img
+                  src="images/project3.png"
+                  alt="King Road Offices"
+                  loading="lazy"
+                />
                 <h6>King Road Offices</h6>
                 <p>Outdoor Flooring</p>
               </div>
@@ -262,7 +295,11 @@
 
             <div class="col-md-6 col-lg-3">
               <div class="project-card text-center">
-                <img src="images/project4.png" alt="Beach Tower Alupang" />
+                <img
+                  src="images/project4.png"
+                  alt="Beach Tower Alupang"
+                  loading="lazy"
+                />
                 <h6>Beach Tower Alupang</h6>
                 <p>Wood Flooring</p>
               </div>
@@ -287,16 +324,17 @@
               alt="Company Logo"
               src="images/footer-logo.svg"
               class="footer-logo-img"
+              loading="lazy"
             />
             <div class="social-icons mt-4">
               <a href="#" aria-label="Facebook"
-                ><img alt="Facebook" src="images/fb.png"
+                ><img alt="Facebook" src="images/fb.png" loading="lazy"
               /></a>
               <a href="#" aria-label="Twitter"
-                ><img alt="Twitter" src="images/twitter.png"
+                ><img alt="Twitter" src="images/twitter.png" loading="lazy"
               /></a>
               <a href="#" aria-label="Instagram"
-                ><img alt="Instagram" src="images/insta.png"
+                ><img alt="Instagram" src="images/insta.png" loading="lazy"
               /></a>
             </div>
           </div>
